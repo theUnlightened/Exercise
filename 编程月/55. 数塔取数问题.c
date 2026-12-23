@@ -39,13 +39,6 @@ int main(){
         if(path[N-1][i]>ma){
             ma = path[N-1][i];
         }
-    }
-    for(i =0;i<N;i++){
-        for(j=0;j<=i;j++){
-            printf("%d ",path[i][j]);
-        }
-        printf("\n");
-    }
-
-    printf("%d",ma);
+    
+    printf("%d\n",ma);
 }
